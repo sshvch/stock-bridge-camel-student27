@@ -4,3 +4,5 @@
 !.env.demo
 reports/
 target/
+.DS_Store
+*.log
