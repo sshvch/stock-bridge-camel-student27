@@ -51,4 +51,4 @@ docker compose -p stock-demo --env-file .env.demo run --rm app submit
 
 Выложи исходники проекта в публичный GitHub-репозиторий и передай преподавателю ссылку. Отчёт за каждый период передаётся командой `submit`. Файлы `.env` и `reports/` исключены из Git.
 
-[Swagger учебного сервера](http://77.67.89.207:8080/swagger-ui/index.html)
+[Swagger учебного сервера](http://212.237.218.162:8080/swagger-ui/index.html)
