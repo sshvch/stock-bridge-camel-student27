@@ -25,7 +25,7 @@ public final class Main {
     private static Object run(String command) throws Exception {
         String demoPeriod = setting("WAREHOUSE_DEMO_PERIOD", "");
         try (DemoServer demo = demoPeriod.isBlank() ? null : new DemoServer(demoPeriod)) {
-            String base = demo == null ? setting("WAREHOUSE_API_URL", "http://212.237.218.162:8080") : demo.baseUrl();
+            String base = demo == null ? setting("WAREHOUSE_API_URL", "http://92.255.174.57:8080") : demo.baseUrl();
             String username = demo == null ? required("WAREHOUSE_API_USER") : "demo";
             String password = demo == null ? required("WAREHOUSE_API_PASSWORD") : "demo";
             Path report = Path.of(setting("WAREHOUSE_REPORT_PATH", "reports/warehouse.csv"));
